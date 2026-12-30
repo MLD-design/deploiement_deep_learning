@@ -60,15 +60,22 @@ Accédez directement à l'application interactive regroupant les 5 meilleurs mod
 
 ---
 
-## Structure recommandée du dépôt
+## Architecture du dépôt
 
 ```text
+├── backup_models/           # Sauvegardes / archives de modèles
+├── models/                  # Meilleurs modèles actifs chargés par l'application
 ├── notebooks/
 │   ├── Baseline_Model_vs_VGG16_vs_DenseNet121_Pneumonia_Detection.ipynb
 │   ├── Baseline_Model_vs_VGG16_vs_DenseNet121_Tuberculosis_Detection.ipynb
 │   ├── DNN_on_Bank_data (1).ipynb
 │   ├── DNN_on_Student_Performance_data.ipynb
 │   └── Image_classification_cnn_cifar10 (1).ipynb
+├── views/                   # Pages / vues de l'interface multipage Streamlit
+├── .gitignore               # Fichiers et dossiers ignorés par Git
+├── app.py                   # Point d'entrée principal de l'application Streamlit
+├── requirements.txt         # Dépendances Python
+└── style.py                 # Thème, CSS et charte graphique Streamlit
 ├── models/                  # Meilleurs modèles sauvegardés (.h5 / .keras)
 ├── app.py                   # Application principale Streamlit
 ├── requirements.txt         # Dépendances Python
